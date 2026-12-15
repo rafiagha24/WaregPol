@@ -32,7 +32,7 @@ Aplikasi web pemesanan makanan untuk mengelola **menu**, **kategori**, **pemesan
 ## Struktur Folder
 
 ```text
-food-ordering/
+WaregPol/
 ├── assets/
 │   ├── css/
 │   │   └── style.css          # Custom styling melengkapi Bootstrap 5
@@ -41,12 +41,13 @@ food-ordering/
 ├── config/
 │   └── database.php           # Koneksi MySQL menggunakan PDO (Prepared Statements)
 ├── database/
-│   └── food_ordering.sql      # Skema tabel & data awal (siap impor ke MySQL)
+│   └── food_ordering.sql      # Skema tabel & data awal (diabaikan Git via .gitignore)
 ├── includes/
 │   ├── auth.php               # Helper sesi, autentikasi, CSRF, XSS, & utilitas
 │   ├── header.php             # Layout responsif sidebar, mobile offcanvas, & topbar
 │   └── footer.php             # Penutup layout & script Bootstrap 5
 ├── uploads/                   # Direktori penyimpanan gambar menu yang diunggah
+├── .gitignore                 # Aturan file yang diabaikan Git (termasuk file .sql)
 ├── index.php                  # Redirect otomatis ke dashboard / login
 ├── login.php                  # Halaman Login
 ├── register.php               # Halaman Registrasi Pelanggan
@@ -57,22 +58,22 @@ food-ordering/
 ├── order_create.php           # Halaman Pemesanan Makanan & Keranjang
 ├── orders.php                 # Daftar & Manajemen Pesanan + Pencarian
 ├── order_detail.php           # Detail Pesanan, Stepper Status, & Riwayat Log
+├── PRD_WaregPol.pdf           # Product Requirements Document (PRD)
 └── README.md                  # Dokumentasi instalasi & penggunaan
 ```
 
 ---
 
-## Petunjuk Instalasi (XAMPP / Laragon)
+## Petunjuk Instalasi (XAMPP)
 
 ### Prasyarat
 - PHP **8.0+** (disarankan PHP 8.1 / 8.2 / 8.3) dengan ekstensi `pdo_mysql` dan `fileinfo` aktif.
-- MySQL **5.7+** atau **8.0+** / MariaDB.
-- Web Server Apache (misal melalui **XAMPP** atau **Laragon**).
+- MySQL **5.7+**
+- Web Server Apache (**XAMPP**)
 
 ### Langkah Instalasi
 1. **Salin Folder Proyek**
-   - Untuk **XAMPP**: salin folder `food-ordering` ke `C:\xampp\htdocs\food-ordering`.
-   - Untuk **Laragon**: salin folder `food-ordering` ke `C:\laragon\www\food-ordering`.
+   - Untuk **XAMPP**: salin folder `WaregPol` ke `C:\xampp\htdocs\WaregPol`.
 2. **Jalankan Apache & MySQL**
    - Buka XAMPP Control Panel / Laragon, lalu klik **Start** pada **Apache** dan **MySQL**.
 3. **Impor Database MySQL**
@@ -83,7 +84,7 @@ food-ordering/
    - Buka `config/database.php` dan sesuaikan `DB_HOST`, `DB_USER`, `DB_PASS`, atau `DB_NAME` jika MySQL lokal Anda menggunakan password berbeda.
    - Default konfigurasi: Host `127.0.0.1`, User `root`, Password kosong (`""`), Database `food_ordering_db`.
 5. **Akses Aplikasi di Browser**
-   - Buka `http://localhost/food-ordering/` di browser Anda.
+   - Buka `http://localhost/WaregPol/` di browser Anda.
 
 ---
 
@@ -97,14 +98,3 @@ food-ordering/
 > Anda juga dapat membuat akun pelanggan baru melalui halaman **Daftar Pelanggan** (`register.php`).
 
 ---
-
-## Checklist Kelengkapan Pengumpulan UAS
-
-- [x] Source code aplikasi PHP Native + Bootstrap 5 + JS (`food-ordering/`)
-- [x] File Database MySQL (`database/food_ordering.sql`)
-- [x] File `README.md` (petunjuk instalasi & penggunaan)
-- [ ] Screenshot halaman Login dan Dashboard *(ambil setelah dijalankan di localhost)*
-- [ ] Screenshot proses CRUD (tambah, edit, hapus) *(ambil setelah dijalankan di localhost)*
-- [ ] Screenshot hasil pengujian aplikasi *(ambil setelah dijalankan di localhost)*
-- [ ] Video demonstrasi aplikasi (3–5 menit)
-- [ ] Kemas sesuai format nama file: `UAS_PemrogramanWeb_NIM_Nama.zip`, `.sql`, dan `.pdf`
