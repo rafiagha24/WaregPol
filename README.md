@@ -95,16 +95,4 @@ food-ordering/
 | **Pelanggan** | `pelanggan` | `password` | Dashboard pelanggan, Pesan Makanan, Lihat & Lacak Riwayat Pesanan sendiri |
 
 > Anda juga dapat membuat akun pelanggan baru melalui halaman **Daftar Pelanggan** (`register.php`).
-
 ---
-
-## Checklist Kelengkapan Pengumpulan UAS
-
-- [x] Source code aplikasi PHP Native + Bootstrap 5 + JS (`food-ordering/`)
-- [x] File Database MySQL (`database/food_ordering.sql`)
-- [x] File `README.md` (petunjuk instalasi & penggunaan)
-- [ ] Screenshot halaman Login dan Dashboard *(ambil setelah dijalankan di localhost)*
-- [ ] Screenshot proses CRUD (tambah, edit, hapus) *(ambil setelah dijalankan di localhost)*
-- [ ] Screenshot hasil pengujian aplikasi *(ambil setelah dijalankan di localhost)*
-- [ ] Video demonstrasi aplikasi (3–5 menit)
-- [ ] Kemas sesuai format nama file: `UAS_PemrogramanWeb_NIM_Nama.zip`, `.sql`, dan `.pdf`
