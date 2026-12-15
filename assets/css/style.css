@@ -1,0 +1,209 @@
+:root {
+    --brand-primary: #e63946;
+    --brand-primary-dark: #c82333;
+    --brand-soft: #fde8ea;
+    --bg-app: #f5f6fa;
+    --sidebar-width: 256px;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1f2937;
+}
+
+.bg-app {
+    background-color: var(--bg-app);
+}
+
+/* Brand Buttons & Colors */
+.text-brand {
+    color: var(--brand-primary) !important;
+}
+
+.bg-brand {
+    background-color: var(--brand-primary) !important;
+    color: #fff;
+}
+
+.btn-brand {
+    background-color: var(--brand-primary);
+    border-color: var(--brand-primary);
+    color: #fff;
+    transition: all 0.2s ease;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+    background-color: var(--brand-primary-dark);
+    border-color: var(--brand-primary-dark);
+    color: #fff;
+}
+
+/* Auth Pages */
+.auth-body {
+    background: linear-gradient(135deg, #fff5f5 0%, #f5f6fa 55%, #ffe3e6 100%);
+}
+
+.auth-header {
+    background: linear-gradient(135deg, var(--brand-primary), #b91c1c);
+}
+
+.brand-icon-lg {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+/* Sidebar */
+.sidebar {
+    width: var(--sidebar-width);
+    min-height: 100vh;
+    background: #ffffff;
+    border-right: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    flex-shrink: 0;
+}
+
+.brand-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    background: linear-gradient(135deg, var(--brand-primary), #b91c1c);
+    color: #fff;
+    font-size: 1.1rem;
+}
+
+.sidebar .nav-link,
+.offcanvas .nav-link {
+    color: #4b5563;
+    font-weight: 500;
+    font-size: 0.92rem;
+    padding: 0.65rem 0.9rem;
+    border-radius: 0.75rem;
+    transition: all 0.18s ease;
+}
+
+.sidebar .nav-link:hover,
+.offcanvas .nav-link:hover {
+    background-color: var(--brand-soft);
+    color: var(--brand-primary);
+}
+
+.sidebar .nav-link.active,
+.offcanvas .nav-link.active {
+    background-color: var(--brand-primary);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(230, 57, 70, 0.25);
+}
+
+.user-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--brand-soft);
+    color: var(--brand-primary);
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Hero Banner & Cards */
+.hero-banner {
+    background: linear-gradient(135deg, #e63946 0%, #c1121f 100%);
+}
+
+.stat-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.08) !important;
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    flex-shrink: 0;
+}
+
+.status-pill-card {
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.status-pill-card:hover {
+    background-color: #fff !important;
+    border-color: var(--brand-primary) !important;
+}
+
+.menu-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.65rem 1.5rem rgba(0, 0, 0, 0.09) !important;
+}
+
+/* Order Progress Stepper */
+.order-stepper .step-dot {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #e5e7eb;
+    color: #6b7280;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    transition: all 0.25s ease;
+}
+
+.order-stepper .step-dot.active {
+    background-color: var(--brand-primary);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(230, 57, 70, 0.35);
+}
+
+/* Timeline */
+.timeline {
+    position: relative;
+    padding-left: 1.25rem;
+    border-left: 2px solid #e5e7eb;
+}
+
+.timeline-item {
+    position: relative;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -1.62rem;
+    top: 0.3rem;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--brand-primary);
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 0 2px var(--brand-soft);
+}
+
+/* Cart Item */
+.cart-item-row {
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.75rem;
+    padding: 0.65rem 0.75rem;
+}
