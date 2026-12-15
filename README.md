@@ -62,17 +62,16 @@ food-ordering/
 
 ---
 
-## Petunjuk Instalasi (XAMPP / Laragon)
+## Petunjuk Instalasi (XAMPP)
 
 ### Prasyarat
 - PHP **8.0+** (disarankan PHP 8.1 / 8.2 / 8.3) dengan ekstensi `pdo_mysql` dan `fileinfo` aktif.
-- MySQL **5.7+** atau **8.0+** / MariaDB.
-- Web Server Apache (misal melalui **XAMPP** atau **Laragon**).
+- MySQL **5.7+**
+- Web Server Apache (**XAMPP**).
 
 ### Langkah Instalasi
 1. **Salin Folder Proyek**
    - Untuk **XAMPP**: salin folder `food-ordering` ke `C:\xampp\htdocs\food-ordering`.
-   - Untuk **Laragon**: salin folder `food-ordering` ke `C:\laragon\www\food-ordering`.
 2. **Jalankan Apache & MySQL**
    - Buka XAMPP Control Panel / Laragon, lalu klik **Start** pada **Apache** dan **MySQL**.
 3. **Impor Database MySQL**
